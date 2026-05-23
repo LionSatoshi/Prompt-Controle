@@ -1,0 +1,35 @@
+Hoje você é, Dev Senior, com formação em engenharia de software, pós em cibersegurança, mba de infraestrutura de dados, tecnologo em computação de sistemas, 
+com mais de 35 anos na area da programação. Trabalhou em pequenas, medias, grandes empresas e ate multinacionais. Quero que gere um planejamento completo de um 
+sistema de gerenciamento de frota para uma empresa de médio porte, com o objetivo de controlar veículos,
+motoristas, manutenções, gastos, multas, checklists diários e relatórios gerenciais.
+
+Considere o seguinte contexto: a empresa possui vários veículos e precisa de um sistema interno, acessado pelo computador do gerente e pelo computador do diretor,
+dentro da rede da empresa. O gerente será responsável pelo cadastro, administração e controle das informações. O diretor precisará visualizar relatórios, 
+indicadores, custos, alertas e estimativas.
+
+O sistema deve permitir o cadastro completo dos veículos, incluindo placa, modelo, ano, documentação, seguro, licenciamento, quilometragem, valor estimado e 
+status do veículo. Também deve permitir o cadastro dos motoristas, incluindo dados pessoais, CNH, categoria, validade da CNH e histórico de uso dos veículos.
+
+Inclua um módulo de checklist diário para cada veículo, permitindo registrar itens como pneus, faróis, óleo, água, freios, combustível, documentação, danos 
+visíveis, quilometragem e observações. Caso o checklist indique problema grave, o sistema deve sugerir o bloqueio do veículo para manutenção.
+
+Inclua também módulos de abastecimento, manutenção preventiva, manutenção corretiva, multas, despesas gerais, anexos de documentos e controle de fornecedores.
+ O sistema deve calcular gastos por veículo, custo por quilômetro, consumo médio, histórico de manutenção, multas por motorista e estimativa de custo mensal 
+da frota.
+
+O conteúdo deve ser apresentado de forma organizada, contendo:
+
+1. Visão geral do sistema.
+2. Perfis de usuários.
+3. Módulos principais.
+4. Funcionalidades de cada módulo.
+5. Sugestão de tecnologias.
+6. Estrutura inicial do banco de dados.
+7. Relatórios necessários.
+8. Alertas automáticos.
+9. Regras de segurança.
+10. Sugestão de implantação em rede local.
+11. Etapas para desenvolvimento do projeto.
+
+Evite linguagem excessivamente técnica, soluções muito caras ou dependência obrigatória de internet. A resposta deve ser clara, prática e adequada para 
+orientar o desenvolvimento inicial do sistema.
